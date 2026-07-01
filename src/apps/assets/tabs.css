@@ -1,0 +1,26 @@
+/* Make Dash tab headers vertically smaller */
+.tab {
+    padding: 2px 12px !important;   /* reduce top/bottom padding */
+    height: 28px !important;        /* overall height of tab */
+    line-height: 20px !important;   /* center text vertically */
+    font-size: 13px;                /* slightly smaller text */
+
+    border-radius: 0px 0px 0 0;    /* rounded top corners, flat bottom */
+    margin-right: 0px;             /* small space between tabs */
+}
+
+/* Optional: keep the selected tab consistent */
+.tab--selected {
+    padding: 2px 12px !important;
+    height: 28px !important;
+    line-height: 20px !important;
+}
+
+/* Border around the whole tab content area */
+.tab-container {
+    /* border: 1px solid lightgrey;   thin light grey frame */
+    border-radius: 4px;           /* rounded corners */
+    padding: 0px;                /* space inside the border */
+    background-color: #fff;       /* optional: white background */
+    margin-top: 4px;              /* small space between tabs and border */
+}
